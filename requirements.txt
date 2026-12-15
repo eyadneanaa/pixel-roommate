@@ -1,0 +1,5 @@
+PySide6-Essentials>=6.6
+psutil>=5.9
+winsdk>=1.0.0b10   # music detection (Windows media sessions); needs Python <= 3.12
+pycaw>=20240316    # optional: disco lights pulse with the audio peak
+pyinstaller>=6.0

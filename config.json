@@ -1,0 +1,103 @@
+{
+  "fps": 10,
+  "scale": 4,
+  "screen": 0,
+  "desk": {
+    "corner": "bottom-left",
+    "x": 80,
+    "y": 0
+  },
+  "bed": {
+    "corner": "bottom-right",
+    "x": 80,
+    "y": 0
+  },
+  "furniture_on_top": false,
+  "system_check_seconds": 2,
+  "sleep_after_seconds": 300,
+  "cpu_hot_percent": 70,
+  "work_apps": [
+    "WindowsTerminal.exe",
+    "cmd.exe",
+    "powershell.exe",
+    "pwsh.exe",
+    "Code.exe",
+    "Claude.exe"
+  ],
+  "music_detection": true,
+  "music_check_seconds": 3,
+  "audio_pulse": true,
+  "run_chance": 0.3,
+  "pause_on_fullscreen": true,
+  "hotkey": "Ctrl+Alt+P",
+  "bubble_font": "Segoe UI",
+  "colors": {
+    "shirt": "#4f8bd6",
+    "hair": "#4a2f27",
+    "skin": "#f2c29b",
+    "pants": "#3b3b55"
+  },
+  "greetings": {
+    "morning": [
+      "Good morning! Coffee first?",
+      "Morning! Big day today.",
+      "Rise and grind!"
+    ],
+    "afternoon": [
+      "Good afternoon!",
+      "Afternoon! How's it going?",
+      "Halfway there!"
+    ],
+    "evening": [
+      "Good evening!",
+      "Evening! Winding down?",
+      "Nice work today."
+    ],
+    "late_night": [
+      "It's late... go to sleep?",
+      "Night owl mode, huh?",
+      "Still up? Me too."
+    ]
+  },
+  "punch_lines": [
+    "ouch!",
+    "why?!",
+    "ok ok I'm working",
+    "hey!",
+    "that hurt...",
+    "what did I do?"
+  ],
+  "ko_lines": [
+    "...really?",
+    "I'm telling HR.",
+    "ok that's enough.",
+    "rude.",
+    "my head..."
+  ],
+  "wake_lines": [
+    "oh! you're back",
+    "*yawn* hi",
+    "I wasn't sleeping!"
+  ],
+  "hot_lines": [
+    "it's getting hot in here",
+    "your CPU is cooking me",
+    "fan... need fan..."
+  ],
+  "typing_lines": [
+    "coding time!",
+    "let's ship it",
+    "*clack clack*"
+  ],
+  "held_lines": [
+    "whoa!",
+    "put me down!",
+    "wheee",
+    "where are we going?"
+  ],
+  "dance_lines": [
+    "this is my song!",
+    "dance break!",
+    "turn it up!"
+  ]
+}
